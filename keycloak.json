@@ -1,0 +1,10 @@
+{
+  "realm": "template_pj_realm",
+  "auth-server-url": "https://172.16.15.236/auth_server/",
+  "ssl-required": "external",
+  "resource": "template_pj_client",
+  "credentials": {
+    "secret": "96sR03AP9bSGEHEswdKpuc1JJkeRScAN"
+  },
+  "confidential-port": 0
+}
